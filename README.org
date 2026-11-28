@@ -1,8 +1,8 @@
 #+author: Naoya Yamashita
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="emacl.el: A simple, lightweight email client for Emacs" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="emacl.el: Planned email client for Emacs, with only a stub so far" width="880"></p>
 
-#+html: <p align="center"><strong>A simple, lightweight email client for Emacs</strong></p>
+#+html: <p align="center"><strong>Planned email client for Emacs, with only a stub so far</strong></p>
 
 #+html: <p align="center"><a href="https://github.com/conao3/emacl.el/actions/workflows/test.yml"><img src="https://github.com/conao3/emacl.el/actions/workflows/test.yml/badge.svg?branch=master" alt="CI"></a> <a href="https://elispore.conao3.com/?q=repo:conao3/emacl.el"><img src="https://img.shields.io/static/v1?label=elispore&amp;message=emacl.el&amp;color=c96442" alt="Elispore"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/emacl.el" alt="License"></a> <a href="emacl.el"><img src="https://img.shields.io/badge/Emacs-26.1%2B-7F5AB6" alt="Emacs 26.1+"></a> <a href="https://github.com/conao3/emacl.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/emacl.el?style=flat" alt="GitHub stars"></a></p>
 
