@@ -5,7 +5,7 @@
 ;; Author: Naoya Yamashita <conao3@gmail.com>
 ;; Version: 0.0.1
 ;; Keywords: convenience
-;; Package-Requires: ((emacs "26.1") (async-await "1.1"))
+;; Package-Requires: ((emacs "26.1"))
 ;; URL: https://github.com/conao3/emacl.el
 
 ;; This program is free software: you can redistribute it and/or modify
@@ -24,16 +24,15 @@
 ;;; Commentary:
 
 ;; Simple email client.
+;; Load the package with (require 'emacl) to register its Custom group.
 
 
 ;;; Code:
 
-(require 'async-await)
-
 (defgroup emacl nil
   "Simple email client."
   :group 'convenience
-  :link '(url-link :tag "Github" "https://github.com/conao3/emacl.el"))
+  :link '(url-link :tag "GitHub" "https://github.com/conao3/emacl.el"))
 
 (provide 'emacl)
 

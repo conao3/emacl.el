@@ -28,7 +28,11 @@
 (require 'cort)
 (require 'emacl)
 
+(cort-deftest emacl-loads-without-async-await
+  '((:eq (featurep 'async-await) nil)))
 
-;; (provide 'emacl-tests)
+(cort-deftest emacl-registers-custom-group
+  '((:equal (assq 'emacl (get 'convenience 'custom-group))
+            '(emacl custom-group))))
 
 ;;; emacl-tests.el ends here
