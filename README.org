@@ -10,11 +10,7 @@
 
 #+html: <h1>emacl.el</h1>
 
-Simple email client for Emacs.
-
-* Overview
-
-emacl.el provides a simple and lightweight email client for Emacs.
+Use [[https://github.com/conao3/gog.el][gog.el]] to read, organize, and draft Gmail messages in Emacs.
 
 * Requirements
 
